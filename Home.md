@@ -4,7 +4,9 @@ Here is pictoral flow of our 5 hour hackathon work.  Great job team.
 
 
 ![](https://github.com/GSA-team-5/GSA-team-5/tree/master/Images/BoxPlot.png)
+
 ![](https://github.com/GSA-team-5/GSA-team-5/tree/master/Images/Bubble Charts.JPG)
+
 ![](https://github.com/GSA-team-5/GSA-team-5/tree/master/Images/RatingCurveCompare.png)
 ![](https://github.com/GSA-team-5/GSA-team-5/tree/master/Images/ScatterPlotSelect.png)
 ![](https://github.com/GSA-team-5/GSA-team-5/tree/master/Images/SpendingPlot.png)
